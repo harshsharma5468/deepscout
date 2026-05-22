@@ -1,0 +1,28 @@
+# Environment — NEVER upload this
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector store (large binary data)
+vectorstore/
+
+# Conversation history (personal data)
+conversations/
+
+# Logs
+logs/
+
+# Data uploads
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
